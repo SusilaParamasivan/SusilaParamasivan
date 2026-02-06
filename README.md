@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi 👋 I'm Susila Paramasivan
 
-<!--
-**SusilaParamasivan/SusilaParamasivan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Frontend Developer (React JS)  
+📱 Interested in Mobile App Development  
+💻 Currently learning React Native  
 
-Here are some ideas to get you started:
+### 🛠 Skills
+- HTML, CSS, JavaScript
+- React JS
+- Basics of React Native
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projects
+- Guess the Number Game (JavaScript)
+- HTML Mini Projects
+- React Practice Projects
+
+### 🎯 Goals
+- Improve React & JavaScript skills
+- Build real-world mobile applications
+- Become a confident frontend developer
